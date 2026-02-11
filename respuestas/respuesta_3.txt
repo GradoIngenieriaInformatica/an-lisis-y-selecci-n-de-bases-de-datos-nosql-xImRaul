@@ -1,1 +1,1 @@
-TIPO | Justificación corta
+SERIES TEMPORALES | Diseñada para la gestión masiva de datos secuenciales y consultas eficientes por intervalos de tiempo.
